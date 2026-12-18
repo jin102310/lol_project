@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- 이하 추가 ---
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+venv/
+.venv/
+env/
+
+# 환경 변수 / 시크릿 (DB 접속 정보 등)
+.env
+.env.*
+!.env.example
+
+# 모델 / 대용량 데이터 / 임시 파일
+*.joblib
+*.pkl
+*.pt
+*.onnx
+*.csv
+*.parquet
+*.zip
+*.tmp
